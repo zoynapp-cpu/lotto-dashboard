@@ -1,52 +1,30 @@
-name: 데이터 수집 및 배포
+name: 화면 배포
 
+# 데이터 수집은 국내 서버(server/setup.sh)가 맡는다.
+# 동행복권이 해외 IP(GitHub 서버) 접속을 막기 때문 (2026-12-03 확인).
+# 서버가 새 데이터를 푸시하면 이 워크플로가 GitHub Pages로 배포한다.
 on:
-  schedule:
-    - cron: '7 * * * *'          # 매시간 (스피또 출고율·잔여 갱신)
-    - cron: '*/10 11-13 * * 6'   # 토요일 20~22시(KST) 10분마다: 로또 추첨 직후
-    - cron: '*/15 10-11 * * 4'   # 목요일 19~20시(KST) 15분마다: 연금복권 추첨 직후
   push:
     branches: [main]
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
 concurrency:
-  group: update
-  cancel-in-progress: false
+  group: pages
+  cancel-in-progress: true
 
 jobs:
-  collect-and-deploy:
+  deploy:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-
-      - name: 수집
-        id: collect
-        continue-on-error: true   # 일부 실패해도 기존 데이터로 배포는 진행
-        run: node scripts/collect.mjs
-
-      - name: 변경분 커밋
-        run: |
-          git config user.name "lotto-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data
-          if git diff --cached --quiet; then
-            echo "데이터 변경 없음"
-          else
-            git commit -m "데이터 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
-            git push
-          fi
 
       - name: 캐시 무효화용 버전 표시
         run: sed -i "s/__V__/${GITHUB_SHA::8}/g" site/index.html
@@ -57,9 +35,3 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
-
-      - name: 수집 실패 표시
-        if: steps.collect.outcome == 'failure'
-        run: |
-          echo "::error::동행복권 데이터 수집 실패 (해외 IP 차단 또는 사이트 구조 변경 가능성)"
-          exit 1
