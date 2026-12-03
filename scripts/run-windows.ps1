@@ -1,6 +1,7 @@
 ﻿# 이 PC(한국 IP)에서 수집 → 바뀐 데이터만 커밋 → GitHub에 푸시 (푸시되면 GitHub Pages 자동 배포)
 # 작업 스케줄러가 주기적으로 실행한다. 등록: scripts\install-task.ps1
 $ErrorActionPreference = 'Continue'
+[Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)  # node 출력(UTF-8) 한글 깨짐 방지
 $repo = Split-Path -Parent $PSScriptRoot
 $log  = Join-Path $repo 'collect.log'
 $node = 'C:\Program Files\nodejs\node.exe'
