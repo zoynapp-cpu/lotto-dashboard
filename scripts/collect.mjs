@@ -18,9 +18,10 @@ const HEADERS = {
 
 async function get(path, { json = true, referer = BASE + '/' } = {}) {
   let lastErr;
-  for (let i = 0; i < 3; i++) {
+  const waits = [3000, 10000, 25000, 45000]; // 일시적 접속 끊김 대비: 점점 길게 기다렸다 재시도
+  for (let i = 0; i <= waits.length; i++) {
     try {
-      const res = await fetch(BASE + path, { headers: { ...HEADERS, Referer: referer }, redirect: 'follow' });
+      const res = await fetch(BASE + path, { headers: { ...HEADERS, Referer: referer }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
       if (!res.ok) throw new Error(`HTTP ${res.status} ${path}`);
       if (res.url.includes('errorPage')) throw new Error(`errorPage 리다이렉트: ${path}`);
       const text = await res.text();
@@ -30,7 +31,9 @@ async function get(path, { json = true, referer = BASE + '/' } = {}) {
       return body.data;
     } catch (e) {
       lastErr = e;
-      await new Promise((r) => setTimeout(r, 1500 * (i + 1)));
+      const why = e.cause?.code || e.cause?.message || e.name;
+      console.error(`  재시도 ${i + 1}: ${e.message}${why ? ` (${why})` : ''} ${path}`);
+      if (i < waits.length) await new Promise((r) => setTimeout(r, waits[i]));
     }
   }
   throw lastErr;
