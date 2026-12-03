@@ -1,0 +1,619 @@
+{
+ "updatedAt": "2026-12-03T07:42:11.317Z",
+ "sp1000": [
+  {
+   "round": 112,
+   "status": "판매중",
+   "shipRate": 6,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 12,
+    "total": 12
+   },
+   "rank2": {
+    "left": 60,
+    "total": 60
+   },
+   "salesEnd": "2026-12-31",
+   "claimEnd": "2027-12-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 111,
+   "status": "판매중",
+   "shipRate": 65,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 5,
+    "total": 11
+   },
+   "rank2": {
+    "left": 42,
+    "total": 55
+   },
+   "salesEnd": "2026-12-31",
+   "claimEnd": "2027-12-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 110,
+   "status": "판매종료",
+   "shipRate": 92,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 12
+   },
+   "rank2": {
+    "left": 5,
+    "total": 60
+   },
+   "salesEnd": "2026-11-30",
+   "claimEnd": "2027-11-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 109,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 1,
+    "total": 12
+   },
+   "rank2": {
+    "left": 1,
+    "total": 60
+   },
+   "salesEnd": "2026-10-31",
+   "claimEnd": "2027-10-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 108,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 11
+   },
+   "rank2": {
+    "left": 2,
+    "total": 55
+   },
+   "salesEnd": "2026-09-30",
+   "claimEnd": "2027-09-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 107,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 1,
+    "total": 12
+   },
+   "rank2": {
+    "left": 0,
+    "total": 60
+   },
+   "salesEnd": "2026-08-31",
+   "claimEnd": "2027-08-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 106,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 1,
+    "total": 12
+   },
+   "rank2": {
+    "left": 1,
+    "total": 60
+   },
+   "salesEnd": "2026-07-31",
+   "claimEnd": "2027-07-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 105,
+   "status": "판매종료",
+   "shipRate": 99,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 11
+   },
+   "rank2": {
+    "left": 2,
+    "total": 55
+   },
+   "salesEnd": "2026-06-30",
+   "claimEnd": "2027-06-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 104,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 1,
+    "total": 11
+   },
+   "rank2": {
+    "left": 0,
+    "total": 55
+   },
+   "salesEnd": "2026-05-31",
+   "claimEnd": "2027-05-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 103,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 11
+   },
+   "rank2": {
+    "left": 0,
+    "total": 55
+   },
+   "salesEnd": "2026-04-30",
+   "claimEnd": "2027-04-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 102,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 11
+   },
+   "rank2": {
+    "left": 0,
+    "total": 55
+   },
+   "salesEnd": "2026-03-31",
+   "claimEnd": "2027-03-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 101,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 10
+   },
+   "rank2": {
+    "left": 6,
+    "total": 50
+   },
+   "salesEnd": "2025-12-31",
+   "claimEnd": "2026-12-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 100,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 10
+   },
+   "rank2": {
+    "left": 0,
+    "total": 50
+   },
+   "salesEnd": "2025-12-31",
+   "claimEnd": "2026-12-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 99,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 10
+   },
+   "rank2": {
+    "left": 0,
+    "total": 50
+   },
+   "salesEnd": "2025-11-30",
+   "claimEnd": "2026-11-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 98,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 10
+   },
+   "rank2": {
+    "left": 0,
+    "total": 50
+   },
+   "salesEnd": "2025-11-30",
+   "claimEnd": "2026-11-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 97,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 10
+   },
+   "rank2": {
+    "left": 1,
+    "total": 50
+   },
+   "salesEnd": "2025-10-31",
+   "claimEnd": "2026-10-31",
+   "asOf": "26-11-06"
+  },
+  {
+   "round": 96,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 10
+   },
+   "rank2": {
+    "left": 2,
+    "total": 50
+   },
+   "salesEnd": "2025-10-31",
+   "claimEnd": "2026-10-31",
+   "asOf": "26-11-06"
+  },
+  {
+   "round": 95,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 10
+   },
+   "rank2": {
+    "left": 1,
+    "total": 50
+   },
+   "salesEnd": "2025-09-30",
+   "claimEnd": "2026-09-30",
+   "asOf": "26-10-02"
+  },
+  {
+   "round": 94,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 9
+   },
+   "rank2": {
+    "left": 0,
+    "total": 45
+   },
+   "salesEnd": "2025-09-30",
+   "claimEnd": "2026-09-30",
+   "asOf": "26-10-02"
+  },
+  {
+   "round": 93,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 9
+   },
+   "rank2": {
+    "left": 1,
+    "total": 45
+   },
+   "salesEnd": "2025-08-31",
+   "claimEnd": "2026-08-31",
+   "asOf": "26-09-04"
+  },
+  {
+   "round": 92,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 9
+   },
+   "rank2": {
+    "left": 1,
+    "total": 45
+   },
+   "salesEnd": "2025-07-31",
+   "claimEnd": "2026-07-31",
+   "asOf": "26-08-07"
+  },
+  {
+   "round": 91,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 1000,
+   "prize1": "5억원",
+   "rank1": {
+    "left": 0,
+    "total": 9
+   },
+   "rank2": {
+    "left": 1,
+    "total": 45
+   },
+   "salesEnd": "2025-06-30",
+   "claimEnd": "2026-06-30",
+   "asOf": "26-07-03"
+  }
+ ],
+ "sp2000": [
+  {
+   "round": 70,
+   "status": "판매중",
+   "shipRate": 73,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 0,
+    "total": 8
+   },
+   "rank2": {
+    "left": 14,
+    "total": 24
+   },
+   "salesEnd": "2026-12-31",
+   "claimEnd": "2027-12-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 69,
+   "status": "판매종료",
+   "shipRate": 99,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 1,
+    "total": 10
+   },
+   "rank2": {
+    "left": 3,
+    "total": 30
+   },
+   "salesEnd": "2026-11-30",
+   "claimEnd": "2027-11-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 68,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 1,
+    "total": 8
+   },
+   "rank2": {
+    "left": 0,
+    "total": 24
+   },
+   "salesEnd": "2026-09-30",
+   "claimEnd": "2027-09-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 67,
+   "status": "판매종료",
+   "shipRate": 81,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 0,
+    "total": 6
+   },
+   "rank2": {
+    "left": 5,
+    "total": 18
+   },
+   "salesEnd": "2026-08-31",
+   "claimEnd": "2027-08-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 66,
+   "status": "판매종료",
+   "shipRate": 74,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 0,
+    "total": 6
+   },
+   "rank2": {
+    "left": 3,
+    "total": 18
+   },
+   "salesEnd": "2026-06-30",
+   "claimEnd": "2027-06-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 65,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 0,
+    "total": 6
+   },
+   "rank2": {
+    "left": 0,
+    "total": 18
+   },
+   "salesEnd": "2026-04-30",
+   "claimEnd": "2027-04-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 64,
+   "status": "판매종료",
+   "shipRate": 80,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 4,
+    "total": 8
+   },
+   "rank2": {
+    "left": 6,
+    "total": 24
+   },
+   "salesEnd": "2025-12-31",
+   "claimEnd": "2026-12-31",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 63,
+   "status": "판매종료",
+   "shipRate": 92,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 2,
+    "total": 8
+   },
+   "rank2": {
+    "left": 1,
+    "total": 24
+   },
+   "salesEnd": "2025-11-30",
+   "claimEnd": "2026-11-30",
+   "asOf": "26-11-27"
+  },
+  {
+   "round": 62,
+   "status": "판매종료",
+   "shipRate": 98,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 0,
+    "total": 6
+   },
+   "rank2": {
+    "left": 1,
+    "total": 18
+   },
+   "salesEnd": "2025-10-31",
+   "claimEnd": "2026-10-31",
+   "asOf": "26-11-06"
+  },
+  {
+   "round": 61,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 0,
+    "total": 6
+   },
+   "rank2": {
+    "left": 1,
+    "total": 18
+   },
+   "salesEnd": "2025-09-30",
+   "claimEnd": "2026-09-30",
+   "asOf": "26-10-02"
+  },
+  {
+   "round": 60,
+   "status": "판매종료",
+   "shipRate": 100,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 0,
+    "total": 6
+   },
+   "rank2": {
+    "left": 0,
+    "total": 18
+   },
+   "salesEnd": "2025-09-30",
+   "claimEnd": "2026-09-30",
+   "asOf": "26-10-02"
+  },
+  {
+   "round": 59,
+   "status": "판매종료",
+   "shipRate": 91,
+   "price": 2000,
+   "prize1": "10억원",
+   "rank1": {
+    "left": 0,
+    "total": 6
+   },
+   "rank2": {
+    "left": 2,
+    "total": 18
+   },
+   "salesEnd": "2025-08-31",
+   "claimEnd": "2026-08-31",
+   "asOf": "26-09-04"
+  }
+ ]
+}

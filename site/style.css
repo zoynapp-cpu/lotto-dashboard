@@ -1,0 +1,203 @@
+:root {
+  --bg: #0b1020;
+  --panel: #141b2f;
+  --panel-2: #1b2440;
+  --line: #2a3557;
+  --ink: #f3f5fb;
+  --ink-2: #b9c1d9;
+  --ink-3: #7f89a8;
+  --accent: #ffd54a;
+  --good: #3ddc97;
+  --muted-bad: #5b6480;
+  --bar: #4f8cff;
+  --bar-bg: #26304d;
+
+  /* 로또 공 색 (번호대별 관례) */
+  --b1: #f7c21b; --b2: #3b8ef0; --b3: #ef4b4b; --b4: #8a94a8; --b5: #2fbf5b;
+
+  /* 화면 크기에 따라 커지는 글자 (24~32인치 FHD 기준) */
+  --fs: clamp(14px, 1.05vw, 26px);
+  --gap: clamp(10px, 1vw, 20px);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Noto Sans KR', system-ui, sans-serif;
+  font-size: var(--fs);
+  display: flex; flex-direction: column;
+  min-height: 100vh;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── 상단 ── */
+.top {
+  display: flex; align-items: center; gap: var(--gap);
+  padding: calc(var(--gap) * .8) calc(var(--gap) * 1.4);
+}
+.top h1 { margin: 0; font-size: 1.6em; font-weight: 900; letter-spacing: -.02em; }
+.clock { color: var(--ink-2); font-size: 1.1em; margin-left: auto; }
+.controls { display: flex; gap: 8px; align-items: center; }
+.seg { display: inline-flex; background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.seg button, .icon-btn {
+  font: inherit; font-size: .85em; color: var(--ink-2); background: none; border: 0;
+  padding: .35em .9em; border-radius: 999px; cursor: pointer;
+}
+.seg button[aria-pressed="true"] { background: var(--accent); color: #1b1600; font-weight: 700; }
+.icon-btn { border: 1px solid var(--line); background: var(--panel); }
+
+/* ── 보드 ── */
+#board { flex: 1; min-height: 0; padding: 0 calc(var(--gap) * 1.4); }
+.panel {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 16px;
+  padding: calc(var(--gap) * 1.1); min-width: 0; min-height: 0; overflow: hidden;
+  display: flex; flex-direction: column; gap: calc(var(--gap) * .8);
+}
+.p-head { display: flex; align-items: baseline; gap: .6em; flex-wrap: wrap; }
+.p-head h2 { margin: 0; font-size: 1.5em; font-weight: 900; }
+.p-head .round { font-size: 1.25em; font-weight: 700; color: var(--accent); }
+.p-head .date { color: var(--ink-3); }
+.empty { color: var(--ink-3); padding: 1em 0; }
+
+/* A: 한눈에 – 2x2 */
+body[data-mode="a"] #board {
+  display: grid; gap: var(--gap);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.1fr);
+  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas: "l p s1" "l p s2";
+}
+body[data-mode="a"] #p-lotto { grid-area: l; }
+body[data-mode="a"] #p-pension { grid-area: p; }
+body[data-mode="a"] #p-sp1000 { grid-area: s1; }
+body[data-mode="a"] #p-sp2000 { grid-area: s2; }
+body[data-mode="a"] .ship .bar { width: 3.5em; }
+body[data-mode="a"] .ball { width: 2.35em; height: 2.35em; }
+/* B: 자동전환 – 한 장씩 크게 */
+body[data-mode="b"] { --fs: clamp(16px, 1.55vw, 36px); }
+body[data-mode="b"] #board { display: grid; }
+body[data-mode="b"] .panel { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .6s; }
+body[data-mode="b"] .panel.on { opacity: 1; visibility: visible; }
+body[data-mode="b"] .p-head h2 { font-size: 1.9em; }
+
+/* ── 로또 공 ── */
+.balls { display: flex; align-items: center; gap: .45em; flex-wrap: wrap; }
+.ball {
+  --c: var(--b1);
+  width: 2.6em; height: 2.6em; border-radius: 50%;
+  display: grid; place-items: center;
+  font-weight: 900; font-size: 1.15em; color: #fff;
+  background: radial-gradient(circle at 32% 28%, color-mix(in srgb, var(--c) 55%, #fff) 0 18%, var(--c) 60%);
+  box-shadow: inset 0 -.18em 0 rgb(0 0 0 / .18);
+  text-shadow: 0 1px 2px rgb(0 0 0 / .45);
+}
+.ball.c1 { --c: var(--b1); } .ball.c2 { --c: var(--b2); } .ball.c3 { --c: var(--b3); }
+.ball.c4 { --c: var(--b4); } .ball.c5 { --c: var(--b5); }
+.plus { color: var(--ink-3); font-weight: 700; font-size: 1.3em; }
+.bonus-lbl { color: var(--ink-3); font-size: .8em; margin-left: .2em; }
+body[data-mode="b"] .hero .ball { font-size: 1.6em; }
+.mini .ball { font-size: .7em; }
+.mini { display: grid; gap: .5em; }
+.mini-row { display: flex; align-items: center; gap: .8em; color: var(--ink-2); }
+.mini-row .r { width: 5em; flex: none; }
+
+/* ── 표 ── */
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .42em .6em; text-align: right; white-space: nowrap; }
+th { color: var(--ink-3); font-weight: 500; font-size: .85em; border-bottom: 1px solid var(--line); }
+td { border-bottom: 1px solid rgb(255 255 255 / .05); }
+th:first-child, td:first-child { text-align: left; }
+td.rank { font-weight: 700; }
+td.amt { font-weight: 700; color: var(--ink); }
+tr.top1 td.amt { color: var(--accent); font-size: 1.12em; }
+td.sub { color: var(--ink-2); }
+.note { color: var(--ink-3); font-size: .8em; font-weight: 400; display: block; }
+
+/* ── 연금복권 번호 ── */
+.pnum { display: flex; align-items: center; gap: .35em; flex-wrap: wrap; }
+.pnum .grp {
+  background: var(--accent); color: #1b1600; font-weight: 900;
+  border-radius: 10px; padding: .25em .55em; font-size: 1.3em; margin-right: .2em;
+}
+.pnum .d {
+  width: 1.7em; height: 2.1em; display: grid; place-items: center;
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px;
+  font-size: 1.35em; font-weight: 900;
+}
+.pnum .lbl { color: var(--ink-3); font-size: .85em; min-width: 3.5em; }
+.pnum.bonus .d { font-size: 1.05em; height: 1.8em; width: 1.4em; color: var(--ink-2); }
+.p-nums { display: flex; flex-direction: column; gap: calc(var(--gap) * .8); }
+body[data-mode="b"] .pnum .d { font-size: 1.8em; }
+/* B 모드 연금복권: 왼쪽 번호 / 오른쪽 표 */
+body[data-mode="b"] #p-pension {
+  display: grid; grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr; column-gap: calc(var(--gap) * 3); align-content: start;
+}
+body[data-mode="b"] #p-pension .p-head { grid-column: 1 / -1; }
+body[data-mode="b"] #p-pension .p-nums { justify-content: center; gap: calc(var(--gap) * 2); }
+body[data-mode="b"] #p-pension td { padding: .3em .6em; }
+body[data-mode="b"] #p-pension td.rank .note { display: inline; margin-left: .6em; }
+
+/* ── 스피또 ── */
+.sp-wrap { display: grid; gap: var(--gap); grid-template-columns: 1fr; min-height: 0; }
+.ship { display: flex; align-items: center; gap: .6em; justify-content: flex-end; }
+.ship .bar { width: 7em; height: .6em; background: var(--bar-bg); border-radius: 4px; overflow: hidden; }
+.ship .bar i { display: block; height: 100%; background: var(--bar); border-radius: 0 4px 4px 0; }
+.ship b { min-width: 3.2em; text-align: right; }
+.left { font-weight: 700; }
+.left small { color: var(--ink-3); font-weight: 400; }
+.tag {
+  display: inline-block; font-size: .72em; font-weight: 700; border-radius: 6px;
+  padding: .12em .45em; margin-left: .45em; vertical-align: .1em;
+}
+.tag.yes { background: color-mix(in srgb, var(--good) 22%, transparent); color: var(--good); }
+.tag.no { background: rgb(255 255 255 / .06); color: var(--muted-bad); }
+tr.sold td { color: var(--ink-3); }
+tr.sold td.amt, tr.sold .left { color: var(--ink-3); }
+
+/* ── 하단 ── */
+.foot {
+  display: flex; gap: var(--gap); align-items: center; flex-wrap: wrap;
+  padding: calc(var(--gap) * .6) calc(var(--gap) * 1.4);
+  color: var(--ink-3); font-size: .78em;
+}
+.foot .src { margin-left: auto; }
+.dots { display: none; gap: 6px; }
+body[data-mode="b"] .dots { display: flex; }
+.dots i { width: 22px; height: 5px; border-radius: 3px; background: var(--line); }
+.dots i.on { background: var(--accent); }
+
+/* ── 폰/작은 화면: 모드 무시하고 세로로 쭉 ── */
+@media (max-width: 900px) {
+  :root, body[data-mode="b"] { --fs: 15px; --gap: 12px; }
+  .top { flex-wrap: wrap; padding: 12px 16px; }
+  .top h1 { font-size: 1.35em; }
+  .clock { margin-left: 0; order: 3; width: 100%; font-size: .9em; }
+  .controls .seg { display: none; }
+  #board, body[data-mode="a"] #board, body[data-mode="b"] #board {
+    display: flex; flex-direction: column; gap: 12px; padding: 0 16px;
+  }
+  #board { flex: none; }
+  body[data-mode] .panel { opacity: 1; visibility: visible; overflow: visible; flex: none; display: flex; }
+  body[data-mode] .p-head h2 { font-size: 1.4em; }
+  body[data-mode] .hero .ball, body[data-mode] .ball { width: 2.1em; height: 2.1em; font-size: .95em; }
+  body[data-mode] .mini .ball { width: 1.9em; height: 1.9em; font-size: .7em; }
+  .balls { flex-wrap: nowrap; gap: .3em; }
+  .mini-row .r { width: 3.6em; }
+  body[data-mode] .pnum .d { font-size: 1.15em; width: 1.6em; }
+  body[data-mode] .pnum.bonus .d { font-size: .95em; }
+  .pnum { flex-wrap: nowrap; }
+  body[data-mode] .p-nums { gap: 10px; }
+  body[data-mode] #p-pension { display: flex; flex-direction: column; }
+  body[data-mode] #p-pension td.rank .note { display: block; margin: 0; }
+  body[data-mode] #p-pension td.amt { white-space: normal; }
+  body[data-mode] .ship .bar { display: none; }
+  .tag { display: block; width: fit-content; margin: .2em 0 0; }
+  .tbl-scroll { overflow-x: auto; }
+  .ship .bar { width: 3.5em; }
+  .foot { padding: 12px 16px; }
+  .foot .src { margin-left: 0; }
+  .dots { display: none !important; }
+  th, td { padding: .4em .35em; }
+}

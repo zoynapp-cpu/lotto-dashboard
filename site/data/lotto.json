@@ -1,0 +1,2305 @@
+{
+ "updatedAt": "2026-12-03T07:42:11.208Z",
+ "draws": [
+  {
+   "round": 1252,
+   "date": "2026-11-28",
+   "numbers": [
+    9,
+    19,
+    23,
+    28,
+    33,
+    44
+   ],
+   "bonus": 43,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 16,
+     "amount": 1759099758,
+     "total": 28145596128
+    },
+    {
+     "rank": 2,
+     "winners": 84,
+     "amount": 55844437,
+     "total": 4690932708
+    },
+    {
+     "rank": 3,
+     "winners": 3704,
+     "amount": 1266451,
+     "total": 4690934504
+    },
+    {
+     "rank": 4,
+     "winners": 166907,
+     "amount": 50000,
+     "total": 8345350000
+    },
+    {
+     "rank": 5,
+     "winners": 2692452,
+     "amount": 5000,
+     "total": 13462260000
+    }
+   ],
+   "sales": 59335073340
+  },
+  {
+   "round": 1251,
+   "date": "2026-11-21",
+   "numbers": [
+    14,
+    18,
+    19,
+    29,
+    40,
+    45
+   ],
+   "bonus": 1,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 14,
+     "amount": 2068843286,
+     "total": 28963806004
+    },
+    {
+     "rank": 2,
+     "winners": 96,
+     "amount": 50284386,
+     "total": 4827301056
+    },
+    {
+     "rank": 3,
+     "winners": 2851,
+     "amount": 1693196,
+     "total": 4827301796
+    },
+    {
+     "rank": 4,
+     "winners": 146963,
+     "amount": 50000,
+     "total": 7348150000
+    },
+    {
+     "rank": 5,
+     "winners": 2505977,
+     "amount": 5000,
+     "total": 12529885000
+    }
+   ],
+   "sales": 58496443856
+  },
+  {
+   "round": 1250,
+   "date": "2026-11-14",
+   "numbers": [
+    1,
+    5,
+    18,
+    23,
+    27,
+    28
+   ],
+   "bonus": 8,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 9,
+     "amount": 3103164459,
+     "total": 27928480131
+    },
+    {
+     "rank": 2,
+     "winners": 100,
+     "amount": 46547467,
+     "total": 4654746700
+    },
+    {
+     "rank": 3,
+     "winners": 3120,
+     "amount": 1491906,
+     "total": 4654746720
+    },
+    {
+     "rank": 4,
+     "winners": 156721,
+     "amount": 50000,
+     "total": 7836050000
+    },
+    {
+     "rank": 5,
+     "winners": 2658318,
+     "amount": 5000,
+     "total": 13291590000
+    }
+   ],
+   "sales": 58365613551
+  },
+  {
+   "round": 1249,
+   "date": "2026-11-07",
+   "numbers": [
+    2,
+    11,
+    16,
+    25,
+    34,
+    35
+   ],
+   "bonus": 14,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 14,
+     "amount": 2025045509,
+     "total": 28350637126
+    },
+    {
+     "rank": 2,
+     "winners": 93,
+     "amount": 50807594,
+     "total": 4725106242
+    },
+    {
+     "rank": 3,
+     "winners": 3550,
+     "amount": 1331016,
+     "total": 4725106800
+    },
+    {
+     "rank": 4,
+     "winners": 162101,
+     "amount": 50000,
+     "total": 8105050000
+    },
+    {
+     "rank": 5,
+     "winners": 2634961,
+     "amount": 5000,
+     "total": 13174805000
+    }
+   ],
+   "sales": 59080705168
+  },
+  {
+   "round": 1248,
+   "date": "2026-10-31",
+   "numbers": [
+    16,
+    18,
+    27,
+    36,
+    38,
+    42
+   ],
+   "bonus": 22,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 15,
+     "amount": 1933658450,
+     "total": 29004876750
+    },
+    {
+     "rank": 2,
+     "winners": 91,
+     "amount": 53122485,
+     "total": 4834146135
+    },
+    {
+     "rank": 3,
+     "winners": 3265,
+     "amount": 1480597,
+     "total": 4834149205
+    },
+    {
+     "rank": 4,
+     "winners": 167745,
+     "amount": 50000,
+     "total": 8387250000
+    },
+    {
+     "rank": 5,
+     "winners": 2723467,
+     "amount": 5000,
+     "total": 13617335000
+    }
+   ],
+   "sales": 60677757090
+  },
+  {
+   "round": 1247,
+   "date": "2026-10-24",
+   "numbers": [
+    8,
+    14,
+    21,
+    22,
+    42,
+    45
+   ],
+   "bonus": 24,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 8,
+     "amount": 3637439250,
+     "total": 29099514000
+    },
+    {
+     "rank": 2,
+     "winners": 74,
+     "amount": 65539446,
+     "total": 4849919004
+    },
+    {
+     "rank": 3,
+     "winners": 2983,
+     "amount": 1625853,
+     "total": 4849919499
+    },
+    {
+     "rank": 4,
+     "winners": 154703,
+     "amount": 50000,
+     "total": 7735150000
+    },
+    {
+     "rank": 5,
+     "winners": 2591204,
+     "amount": 5000,
+     "total": 12956020000
+    }
+   ],
+   "sales": 59490522503
+  },
+  {
+   "round": 1246,
+   "date": "2026-10-17",
+   "numbers": [
+    16,
+    22,
+    23,
+    24,
+    27,
+    28
+   ],
+   "bonus": 6,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 16,
+     "amount": 1881025430,
+     "total": 30096406880
+    },
+    {
+     "rank": 2,
+     "winners": 64,
+     "amount": 78376060,
+     "total": 5016067840
+    },
+    {
+     "rank": 3,
+     "winners": 3350,
+     "amount": 1497334,
+     "total": 5016068900
+    },
+    {
+     "rank": 4,
+     "winners": 155108,
+     "amount": 50000,
+     "total": 7755400000
+    },
+    {
+     "rank": 5,
+     "winners": 2608922,
+     "amount": 5000,
+     "total": 13044610000
+    }
+   ],
+   "sales": 60928553620
+  },
+  {
+   "round": 1245,
+   "date": "2026-10-10",
+   "numbers": [
+    4,
+    5,
+    25,
+    28,
+    32,
+    42
+   ],
+   "bonus": 12,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 10,
+     "amount": 3006515775,
+     "total": 30065157750
+    },
+    {
+     "rank": 2,
+     "winners": 91,
+     "amount": 55064392,
+     "total": 5010859672
+    },
+    {
+     "rank": 3,
+     "winners": 3102,
+     "amount": 1615365,
+     "total": 5010862230
+    },
+    {
+     "rank": 4,
+     "winners": 163177,
+     "amount": 50000,
+     "total": 8158850000
+    },
+    {
+     "rank": 5,
+     "winners": 2786728,
+     "amount": 5000,
+     "total": 13933640000
+    }
+   ],
+   "sales": 62179369652
+  },
+  {
+   "round": 1244,
+   "date": "2026-10-03",
+   "numbers": [
+    1,
+    13,
+    18,
+    26,
+    34,
+    38
+   ],
+   "bonus": 25,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 18,
+     "amount": 1604686625,
+     "total": 28884359250
+    },
+    {
+     "rank": 2,
+     "winners": 80,
+     "amount": 60175749,
+     "total": 4814059920
+    },
+    {
+     "rank": 3,
+     "winners": 3731,
+     "amount": 1290287,
+     "total": 4814060797
+    },
+    {
+     "rank": 4,
+     "winners": 179216,
+     "amount": 50000,
+     "total": 8960800000
+    },
+    {
+     "rank": 5,
+     "winners": 2848954,
+     "amount": 5000,
+     "total": 14244770000
+    }
+   ],
+   "sales": 61718049967
+  },
+  {
+   "round": 1243,
+   "date": "2026-09-26",
+   "numbers": [
+    9,
+    18,
+    24,
+    38,
+    43,
+    44
+   ],
+   "bonus": 35,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 12,
+     "amount": 2592525282,
+     "total": 31110303384
+    },
+    {
+     "rank": 2,
+     "winners": 115,
+     "amount": 45087397,
+     "total": 5185050655
+    },
+    {
+     "rank": 3,
+     "winners": 3591,
+     "amount": 1443902,
+     "total": 5185052082
+    },
+    {
+     "rank": 4,
+     "winners": 174306,
+     "amount": 50000,
+     "total": 8715300000
+    },
+    {
+     "rank": 5,
+     "winners": 2853501,
+     "amount": 5000,
+     "total": 14267505000
+    }
+   ],
+   "sales": 64463211121
+  },
+  {
+   "round": 1242,
+   "date": "2026-09-19",
+   "numbers": [
+    2,
+    4,
+    10,
+    16,
+    31,
+    41
+   ],
+   "bonus": 9,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 9,
+     "amount": 3281029250,
+     "total": 29529263250
+    },
+    {
+     "rank": 2,
+     "winners": 104,
+     "amount": 47322538,
+     "total": 4921543952
+    },
+    {
+     "rank": 3,
+     "winners": 3206,
+     "amount": 1535105,
+     "total": 4921546630
+    },
+    {
+     "rank": 4,
+     "winners": 165377,
+     "amount": 50000,
+     "total": 8268850000
+    },
+    {
+     "rank": 5,
+     "winners": 2729145,
+     "amount": 5000,
+     "total": 13645725000
+    }
+   ],
+   "sales": 61286928832
+  },
+  {
+   "round": 1241,
+   "date": "2026-09-12",
+   "numbers": [
+    7,
+    13,
+    16,
+    23,
+    24,
+    43
+   ],
+   "bonus": 9,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 18,
+     "amount": 1628391980,
+     "total": 29311055640
+    },
+    {
+     "rank": 2,
+     "winners": 90,
+     "amount": 54279733,
+     "total": 4885175970
+    },
+    {
+     "rank": 3,
+     "winners": 3254,
+     "amount": 1501284,
+     "total": 4885178136
+    },
+    {
+     "rank": 4,
+     "winners": 165086,
+     "amount": 50000,
+     "total": 8254300000
+    },
+    {
+     "rank": 5,
+     "winners": 2724667,
+     "amount": 5000,
+     "total": 13623335000
+    }
+   ],
+   "sales": 60959044746
+  },
+  {
+   "round": 1240,
+   "date": "2026-09-05",
+   "numbers": [
+    11,
+    13,
+    19,
+    20,
+    31,
+    44
+   ],
+   "bonus": 27,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 16,
+     "amount": 1791817758,
+     "total": 28669084128
+    },
+    {
+     "rank": 2,
+     "winners": 78,
+     "amount": 61258727,
+     "total": 4778180706
+    },
+    {
+     "rank": 3,
+     "winners": 3087,
+     "amount": 1547840,
+     "total": 4778182080
+    },
+    {
+     "rank": 4,
+     "winners": 155202,
+     "amount": 50000,
+     "total": 7760100000
+    },
+    {
+     "rank": 5,
+     "winners": 2619423,
+     "amount": 5000,
+     "total": 13097115000
+    }
+   ],
+   "sales": 59082661914
+  },
+  {
+   "round": 1239,
+   "date": "2026-08-29",
+   "numbers": [
+    11,
+    13,
+    22,
+    32,
+    33,
+    36
+   ],
+   "bonus": 8,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 13,
+     "amount": 2214789375,
+     "total": 28792261875
+    },
+    {
+     "rank": 2,
+     "winners": 71,
+     "amount": 67587470,
+     "total": 4798710370
+    },
+    {
+     "rank": 3,
+     "winners": 3081,
+     "amount": 1557518,
+     "total": 4798712958
+    },
+    {
+     "rank": 4,
+     "winners": 152825,
+     "amount": 50000,
+     "total": 7641250000
+    },
+    {
+     "rank": 5,
+     "winners": 2570542,
+     "amount": 5000,
+     "total": 12852710000
+    }
+   ],
+   "sales": 58883645203
+  },
+  {
+   "round": 1238,
+   "date": "2026-08-22",
+   "numbers": [
+    2,
+    13,
+    18,
+    32,
+    38,
+    42
+   ],
+   "bonus": 22,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 23,
+     "amount": 1197258718,
+     "total": 27536950514
+    },
+    {
+     "rank": 2,
+     "winners": 84,
+     "amount": 54636807,
+     "total": 4589491788
+    },
+    {
+     "rank": 3,
+     "winners": 3235,
+     "amount": 1418700,
+     "total": 4589494500
+    },
+    {
+     "rank": 4,
+     "winners": 156141,
+     "amount": 50000,
+     "total": 7807050000
+    },
+    {
+     "rank": 5,
+     "winners": 2549183,
+     "amount": 5000,
+     "total": 12745915000
+    }
+   ],
+   "sales": 57268901802
+  },
+  {
+   "round": 1237,
+   "date": "2026-08-15",
+   "numbers": [
+    10,
+    20,
+    23,
+    34,
+    37,
+    40
+   ],
+   "bonus": 36,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 23,
+     "amount": 1214932680,
+     "total": 27943451640
+    },
+    {
+     "rank": 2,
+     "winners": 75,
+     "amount": 62096560,
+     "total": 4657242000
+    },
+    {
+     "rank": 3,
+     "winners": 3745,
+     "amount": 1243590,
+     "total": 4657244550
+    },
+    {
+     "rank": 4,
+     "winners": 172132,
+     "amount": 50000,
+     "total": 8606600000
+    },
+    {
+     "rank": 5,
+     "winners": 2663409,
+     "amount": 5000,
+     "total": 13317045000
+    }
+   ],
+   "sales": 59181583190
+  },
+  {
+   "round": 1236,
+   "date": "2026-08-08",
+   "numbers": [
+    12,
+    18,
+    21,
+    29,
+    34,
+    38
+   ],
+   "bonus": 10,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 11,
+     "amount": 2441919375,
+     "total": 26861113125
+    },
+    {
+     "rank": 2,
+     "winners": 84,
+     "amount": 53295860,
+     "total": 4476852240
+    },
+    {
+     "rank": 3,
+     "winners": 3371,
+     "amount": 1328049,
+     "total": 4476853179
+    },
+    {
+     "rank": 4,
+     "winners": 161927,
+     "amount": 50000,
+     "total": 8096350000
+    },
+    {
+     "rank": 5,
+     "winners": 2624850,
+     "amount": 5000,
+     "total": 13124250000
+    }
+   ],
+   "sales": 57035418544
+  },
+  {
+   "round": 1235,
+   "date": "2026-08-01",
+   "numbers": [
+    6,
+    7,
+    11,
+    15,
+    39,
+    43
+   ],
+   "bonus": 20,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 9,
+     "amount": 3090961625,
+     "total": 27818654625
+    },
+    {
+     "rank": 2,
+     "winners": 82,
+     "amount": 56541981,
+     "total": 4636442442
+    },
+    {
+     "rank": 3,
+     "winners": 2859,
+     "amount": 1621701,
+     "total": 4636443159
+    },
+    {
+     "rank": 4,
+     "winners": 154048,
+     "amount": 50000,
+     "total": 7702400000
+    },
+    {
+     "rank": 5,
+     "winners": 2585719,
+     "amount": 5000,
+     "total": 12928595000
+    }
+   ],
+   "sales": 57722535226
+  },
+  {
+   "round": 1234,
+   "date": "2026-07-25",
+   "numbers": [
+    1,
+    15,
+    19,
+    31,
+    35,
+    43
+   ],
+   "bonus": 27,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 18,
+     "amount": 1595129563,
+     "total": 28712332134
+    },
+    {
+     "rank": 2,
+     "winners": 71,
+     "amount": 67399841,
+     "total": 4785388711
+    },
+    {
+     "rank": 3,
+     "winners": 2985,
+     "amount": 1603146,
+     "total": 4785390810
+    },
+    {
+     "rank": 4,
+     "winners": 146684,
+     "amount": 50000,
+     "total": 7334200000
+    },
+    {
+     "rank": 5,
+     "winners": 2475581,
+     "amount": 5000,
+     "total": 12377905000
+    }
+   ],
+   "sales": 57995216655
+  },
+  {
+   "round": 1233,
+   "date": "2026-07-18",
+   "numbers": [
+    2,
+    7,
+    20,
+    25,
+    37,
+    40
+   ],
+   "bonus": 29,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 31,
+     "amount": 837965396,
+     "total": 25976927276
+    },
+    {
+     "rank": 2,
+     "winners": 76,
+     "amount": 56966946,
+     "total": 4329487896
+    },
+    {
+     "rank": 3,
+     "winners": 4438,
+     "amount": 975550,
+     "total": 4329490900
+    },
+    {
+     "rank": 4,
+     "winners": 185487,
+     "amount": 50000,
+     "total": 9274350000
+    },
+    {
+     "rank": 5,
+     "winners": 2833927,
+     "amount": 5000,
+     "total": 14169635000
+    }
+   ],
+   "sales": 58079891072
+  },
+  {
+   "round": 1232,
+   "date": "2026-07-11",
+   "numbers": [
+    12,
+    15,
+    19,
+    22,
+    24,
+    36
+   ],
+   "bonus": 3,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 11,
+     "amount": 2533260819,
+     "total": 27865869009
+    },
+    {
+     "rank": 2,
+     "winners": 92,
+     "amount": 50481647,
+     "total": 4644311524
+    },
+    {
+     "rank": 3,
+     "winners": 2984,
+     "amount": 1556405,
+     "total": 4644312520
+    },
+    {
+     "rank": 4,
+     "winners": 149349,
+     "amount": 50000,
+     "total": 7467450000
+    },
+    {
+     "rank": 5,
+     "winners": 2539242,
+     "amount": 5000,
+     "total": 12696210000
+    }
+   ],
+   "sales": 57318153053
+  },
+  {
+   "round": 1231,
+   "date": "2026-07-04",
+   "numbers": [
+    4,
+    13,
+    14,
+    18,
+    31,
+    38
+   ],
+   "bonus": 15,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 17,
+     "amount": 1652990074,
+     "total": 28100831258
+    },
+    {
+     "rank": 2,
+     "winners": 92,
+     "amount": 50907303,
+     "total": 4683471876
+    },
+    {
+     "rank": 3,
+     "winners": 3329,
+     "amount": 1406871,
+     "total": 4683473559
+    },
+    {
+     "rank": 4,
+     "winners": 162821,
+     "amount": 50000,
+     "total": 8141050000
+    },
+    {
+     "rank": 5,
+     "winners": 2686693,
+     "amount": 5000,
+     "total": 13433465000
+    }
+   ],
+   "sales": 59042291693
+  },
+  {
+   "round": 1230,
+   "date": "2026-06-27",
+   "numbers": [
+    3,
+    8,
+    9,
+    22,
+    28,
+    42
+   ],
+   "bonus": 45,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 16,
+     "amount": 1771357196,
+     "total": 28341715136
+    },
+    {
+     "rank": 2,
+     "winners": 90,
+     "amount": 52484658,
+     "total": 4723619220
+    },
+    {
+     "rank": 3,
+     "winners": 3336,
+     "amount": 1415953,
+     "total": 4723619208
+    },
+    {
+     "rank": 4,
+     "winners": 168902,
+     "amount": 50000,
+     "total": 8445100000
+    },
+    {
+     "rank": 5,
+     "winners": 2770957,
+     "amount": 5000,
+     "total": 13854785000
+    }
+   ],
+   "sales": 60088838564
+  },
+  {
+   "round": 1229,
+   "date": "2026-06-20",
+   "numbers": [
+    12,
+    13,
+    29,
+    34,
+    37,
+    42
+   ],
+   "bonus": 16,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 8,
+     "amount": 3519759000,
+     "total": 28158072000
+    },
+    {
+     "rank": 2,
+     "winners": 89,
+     "amount": 52730472,
+     "total": 4693012008
+    },
+    {
+     "rank": 3,
+     "winners": 2925,
+     "amount": 1604449,
+     "total": 4693013325
+    },
+    {
+     "rank": 4,
+     "winners": 152290,
+     "amount": 50000,
+     "total": 7614500000
+    },
+    {
+     "rank": 5,
+     "winners": 2583834,
+     "amount": 5000,
+     "total": 12919170000
+    }
+   ],
+   "sales": 58077767333
+  },
+  {
+   "round": 1228,
+   "date": "2026-06-13",
+   "numbers": [
+    24,
+    29,
+    30,
+    31,
+    35,
+    44
+   ],
+   "bonus": 1,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 11,
+     "amount": 2698334421,
+     "total": 29681678631
+    },
+    {
+     "rank": 2,
+     "winners": 83,
+     "amount": 59601765,
+     "total": 4946946495
+    },
+    {
+     "rank": 3,
+     "winners": 2836,
+     "amount": 1744340,
+     "total": 4946948240
+    },
+    {
+     "rank": 4,
+     "winners": 147604,
+     "amount": 50000,
+     "total": 7380200000
+    },
+    {
+     "rank": 5,
+     "winners": 2514073,
+     "amount": 5000,
+     "total": 12570365000
+    }
+   ],
+   "sales": 59526138366
+  },
+  {
+   "round": 1227,
+   "date": "2026-06-06",
+   "numbers": [
+    1,
+    14,
+    16,
+    34,
+    41,
+    44
+   ],
+   "bonus": 13,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 11,
+     "amount": 2674808455,
+     "total": 29422893005
+    },
+    {
+     "rank": 2,
+     "winners": 70,
+     "amount": 70054508,
+     "total": 4903815560
+    },
+    {
+     "rank": 3,
+     "winners": 3042,
+     "amount": 1612037,
+     "total": 4903816554
+    },
+    {
+     "rank": 4,
+     "winners": 151881,
+     "amount": 50000,
+     "total": 7594050000
+    },
+    {
+     "rank": 5,
+     "winners": 2523341,
+     "amount": 5000,
+     "total": 12616705000
+    }
+   ],
+   "sales": 59441280119
+  },
+  {
+   "round": 1226,
+   "date": "2026-05-30",
+   "numbers": [
+    4,
+    6,
+    13,
+    17,
+    26,
+    28
+   ],
+   "bonus": 41,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 10,
+     "amount": 2815230113,
+     "total": 28152301130
+    },
+    {
+     "rank": 2,
+     "winners": 75,
+     "amount": 62560670,
+     "total": 4692050250
+    },
+    {
+     "rank": 3,
+     "winners": 3557,
+     "amount": 1319104,
+     "total": 4692052928
+    },
+    {
+     "rank": 4,
+     "winners": 171525,
+     "amount": 50000,
+     "total": 8576250000
+    },
+    {
+     "rank": 5,
+     "winners": 2803464,
+     "amount": 5000,
+     "total": 14017320000
+    }
+   ],
+   "sales": 60129974308
+  },
+  {
+   "round": 1225,
+   "date": "2026-05-23",
+   "numbers": [
+    8,
+    9,
+    19,
+    25,
+    41,
+    42
+   ],
+   "bonus": 33,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 13,
+     "amount": 2228133087,
+     "total": 28965730131
+    },
+    {
+     "rank": 2,
+     "winners": 76,
+     "amount": 63521338,
+     "total": 4827621688
+    },
+    {
+     "rank": 3,
+     "winners": 3333,
+     "amount": 1448432,
+     "total": 4827623856
+    },
+    {
+     "rank": 4,
+     "winners": 161090,
+     "amount": 50000,
+     "total": 8054500000
+    },
+    {
+     "rank": 5,
+     "winners": 2705194,
+     "amount": 5000,
+     "total": 13525970000
+    }
+   ],
+   "sales": 60201445675
+  },
+  {
+   "round": 1224,
+   "date": "2026-05-16",
+   "numbers": [
+    9,
+    18,
+    21,
+    27,
+    44,
+    45
+   ],
+   "bonus": 28,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 12,
+     "amount": 2414855250,
+     "total": 28978263000
+    },
+    {
+     "rank": 2,
+     "winners": 70,
+     "amount": 68995865,
+     "total": 4829710550
+    },
+    {
+     "rank": 3,
+     "winners": 3373,
+     "amount": 1431874,
+     "total": 4829711002
+    },
+    {
+     "rank": 4,
+     "winners": 166726,
+     "amount": 50000,
+     "total": 8336300000
+    },
+    {
+     "rank": 5,
+     "winners": 2716244,
+     "amount": 5000,
+     "total": 13581220000
+    }
+   ],
+   "sales": 60555204552
+  },
+  {
+   "round": 1223,
+   "date": "2026-05-09",
+   "numbers": [
+    16,
+    18,
+    20,
+    32,
+    33,
+    39
+   ],
+   "bonus": 26,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 16,
+     "amount": 1857554133,
+     "total": 29720866128
+    },
+    {
+     "rank": 2,
+     "winners": 103,
+     "amount": 48092017,
+     "total": 4953477751
+    },
+    {
+     "rank": 3,
+     "winners": 3481,
+     "amount": 1423005,
+     "total": 4953480405
+    },
+    {
+     "rank": 4,
+     "winners": 161967,
+     "amount": 50000,
+     "total": 8098350000
+    },
+    {
+     "rank": 5,
+     "winners": 2716882,
+     "amount": 5000,
+     "total": 13584410000
+    }
+   ],
+   "sales": 61310584284
+  },
+  {
+   "round": 1222,
+   "date": "2026-05-02",
+   "numbers": [
+    4,
+    11,
+    17,
+    22,
+    32,
+    41
+   ],
+   "bonus": 34,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 24,
+     "amount": 1202986844,
+     "total": 28871684256
+    },
+    {
+     "rank": 2,
+     "winners": 115,
+     "amount": 41843021,
+     "total": 4811947415
+    },
+    {
+     "rank": 3,
+     "winners": 4081,
+     "amount": 1179110,
+     "total": 4811947910
+    },
+    {
+     "rank": 4,
+     "winners": 182844,
+     "amount": 50000,
+     "total": 9142200000
+    },
+    {
+     "rank": 5,
+     "winners": 2896800,
+     "amount": 5000,
+     "total": 14484000000
+    }
+   ],
+   "sales": 62121779581
+  },
+  {
+   "round": 1221,
+   "date": "2026-04-25",
+   "numbers": [
+    6,
+    13,
+    18,
+    28,
+    30,
+    36
+   ],
+   "bonus": 9,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 16,
+     "amount": 1830801165,
+     "total": 29292818640
+    },
+    {
+     "rank": 2,
+     "winners": 96,
+     "amount": 50855588,
+     "total": 4882136448
+    },
+    {
+     "rank": 3,
+     "winners": 3465,
+     "amount": 1408986,
+     "total": 4882136490
+    },
+    {
+     "rank": 4,
+     "winners": 174082,
+     "amount": 50000,
+     "total": 8704100000
+    },
+    {
+     "rank": 5,
+     "winners": 2745724,
+     "amount": 5000,
+     "total": 13728620000
+    }
+   ],
+   "sales": 61489811578
+  },
+  {
+   "round": 1220,
+   "date": "2026-04-18",
+   "numbers": [
+    2,
+    22,
+    25,
+    28,
+    34,
+    43
+   ],
+   "bonus": 16,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 14,
+     "amount": 2114514161,
+     "total": 29603198254
+    },
+    {
+     "rank": 2,
+     "winners": 85,
+     "amount": 58045487,
+     "total": 4933866395
+    },
+    {
+     "rank": 3,
+     "winners": 3192,
+     "amount": 1545698,
+     "total": 4933868016
+    },
+    {
+     "rank": 4,
+     "winners": 161279,
+     "amount": 50000,
+     "total": 8063950000
+    },
+    {
+     "rank": 5,
+     "winners": 2688906,
+     "amount": 5000,
+     "total": 13444530000
+    }
+   ],
+   "sales": 60979412665
+  },
+  {
+   "round": 1219,
+   "date": "2026-04-11",
+   "numbers": [
+    1,
+    2,
+    15,
+    28,
+    39,
+    45
+   ],
+   "bonus": 31,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 12,
+     "amount": 2508232844,
+     "total": 30098794128
+    },
+    {
+     "rank": 2,
+     "winners": 77,
+     "amount": 65148906,
+     "total": 5016465762
+    },
+    {
+     "rank": 3,
+     "winners": 3079,
+     "amount": 1629252,
+     "total": 5016466908
+    },
+    {
+     "rank": 4,
+     "winners": 150733,
+     "amount": 50000,
+     "total": 7536650000
+    },
+    {
+     "rank": 5,
+     "winners": 2560905,
+     "amount": 5000,
+     "total": 12804525000
+    }
+   ],
+   "sales": 60472901798
+  },
+  {
+   "round": 1218,
+   "date": "2026-04-04",
+   "numbers": [
+    3,
+    28,
+    31,
+    32,
+    42,
+    45
+   ],
+   "bonus": 25,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 18,
+     "amount": 1714482042,
+     "total": 30860676756
+    },
+    {
+     "rank": 2,
+     "winners": 80,
+     "amount": 64293077,
+     "total": 5143446160
+    },
+    {
+     "rank": 3,
+     "winners": 2889,
+     "amount": 1780356,
+     "total": 5143448484
+    },
+    {
+     "rank": 4,
+     "winners": 150326,
+     "amount": 50000,
+     "total": 7516300000
+    },
+    {
+     "rank": 5,
+     "winners": 2600819,
+     "amount": 5000,
+     "total": 13004095000
+    }
+   ],
+   "sales": 61667966400
+  },
+  {
+   "round": 1217,
+   "date": "2026-03-28",
+   "numbers": [
+    8,
+    10,
+    15,
+    20,
+    29,
+    31
+   ],
+   "bonus": 41,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 14,
+     "amount": 2179738018,
+     "total": 30516332252
+    },
+    {
+     "rank": 2,
+     "winners": 85,
+     "amount": 59835946,
+     "total": 5086055410
+    },
+    {
+     "rank": 3,
+     "winners": 3344,
+     "amount": 1520950,
+     "total": 5086056800
+    },
+    {
+     "rank": 4,
+     "winners": 163563,
+     "amount": 50000,
+     "total": 8178150000
+    },
+    {
+     "rank": 5,
+     "winners": 2742207,
+     "amount": 5000,
+     "total": 13711035000
+    }
+   ],
+   "sales": 62577629462
+  },
+  {
+   "round": 1216,
+   "date": "2026-03-21",
+   "numbers": [
+    3,
+    10,
+    14,
+    15,
+    23,
+    24
+   ],
+   "bonus": 25,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 14,
+     "amount": 2148654000,
+     "total": 30081156000
+    },
+    {
+     "rank": 2,
+     "winners": 87,
+     "amount": 57626736,
+     "total": 5013526032
+    },
+    {
+     "rank": 3,
+     "winners": 3181,
+     "amount": 1576085,
+     "total": 5013526385
+    },
+    {
+     "rank": 4,
+     "winners": 168089,
+     "amount": 50000,
+     "total": 8404450000
+    },
+    {
+     "rank": 5,
+     "winners": 2853121,
+     "amount": 5000,
+     "total": 14265605000
+    }
+   ],
+   "sales": 62778263417
+  },
+  {
+   "round": 1215,
+   "date": "2026-03-14",
+   "numbers": [
+    13,
+    15,
+    19,
+    21,
+    44,
+    45
+   ],
+   "bonus": 39,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 16,
+     "amount": 1998542133,
+     "total": 31976674128
+    },
+    {
+     "rank": 2,
+     "winners": 76,
+     "amount": 70124286,
+     "total": 5329445736
+    },
+    {
+     "rank": 3,
+     "winners": 3120,
+     "amount": 1708156,
+     "total": 5329446720
+    },
+    {
+     "rank": 4,
+     "winners": 153024,
+     "amount": 50000,
+     "total": 7651200000
+    },
+    {
+     "rank": 5,
+     "winners": 2640357,
+     "amount": 5000,
+     "total": 13201785000
+    }
+   ],
+   "sales": 63488551584
+  },
+  {
+   "round": 1214,
+   "date": "2026-03-07",
+   "numbers": [
+    10,
+    15,
+    19,
+    27,
+    30,
+    33
+   ],
+   "bonus": 14,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 12,
+     "amount": 2431577188,
+     "total": 29178926256
+    },
+    {
+     "rank": 2,
+     "winners": 99,
+     "amount": 49122772,
+     "total": 4863154428
+    },
+    {
+     "rank": 3,
+     "winners": 3618,
+     "amount": 1344156,
+     "total": 4863156408
+    },
+    {
+     "rank": 4,
+     "winners": 177889,
+     "amount": 50000,
+     "total": 8894450000
+    },
+    {
+     "rank": 5,
+     "winners": 2921649,
+     "amount": 5000,
+     "total": 14608245000
+    }
+   ],
+   "sales": 62407932092
+  },
+  {
+   "round": 1213,
+   "date": "2026-02-28",
+   "numbers": [
+    5,
+    11,
+    25,
+    27,
+    36,
+    38
+   ],
+   "bonus": 2,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 18,
+     "amount": 1740011646,
+     "total": 31320209628
+    },
+    {
+     "rank": 2,
+     "winners": 110,
+     "amount": 47454864,
+     "total": 5220035040
+    },
+    {
+     "rank": 3,
+     "winners": 3724,
+     "amount": 1401728,
+     "total": 5220035072
+    },
+    {
+     "rank": 4,
+     "winners": 180063,
+     "amount": 50000,
+     "total": 9003150000
+    },
+    {
+     "rank": 5,
+     "winners": 2958422,
+     "amount": 5000,
+     "total": 14792110000
+    }
+   ],
+   "sales": 65555539740
+  },
+  {
+   "round": 1212,
+   "date": "2026-02-21",
+   "numbers": [
+    5,
+    8,
+    25,
+    31,
+    41,
+    44
+   ],
+   "bonus": 45,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 12,
+     "amount": 2654089032,
+     "total": 31849068384
+    },
+    {
+     "rank": 2,
+     "winners": 79,
+     "amount": 67192128,
+     "total": 5308178112
+    },
+    {
+     "rank": 3,
+     "winners": 3482,
+     "amount": 1524463,
+     "total": 5308180166
+    },
+    {
+     "rank": 4,
+     "winners": 175609,
+     "amount": 50000,
+     "total": 8780450000
+    },
+    {
+     "rank": 5,
+     "winners": 2923618,
+     "amount": 5000,
+     "total": 14618090000
+    }
+   ],
+   "sales": 65863966662
+  },
+  {
+   "round": 1211,
+   "date": "2026-02-14",
+   "numbers": [
+    23,
+    26,
+    27,
+    35,
+    38,
+    40
+   ],
+   "bonus": 10,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 14,
+     "amount": 2370956036,
+     "total": 33193384504
+    },
+    {
+     "rank": 2,
+     "winners": 86,
+     "amount": 64328265,
+     "total": 5532230790
+    },
+    {
+     "rank": 3,
+     "winners": 3332,
+     "amount": 1660334,
+     "total": 5532232888
+    },
+    {
+     "rank": 4,
+     "winners": 174056,
+     "amount": 50000,
+     "total": 8702800000
+    },
+    {
+     "rank": 5,
+     "winners": 2902451,
+     "amount": 5000,
+     "total": 14512255000
+    }
+   ],
+   "sales": 67472903182
+  },
+  {
+   "round": 1210,
+   "date": "2026-02-07",
+   "numbers": [
+    1,
+    7,
+    9,
+    17,
+    27,
+    38
+   ],
+   "bonus": 31,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 24,
+     "amount": 1102298407,
+     "total": 26455161768
+    },
+    {
+     "rank": 2,
+     "winners": 153,
+     "amount": 28818259,
+     "total": 4409193627
+    },
+    {
+     "rank": 3,
+     "winners": 4649,
+     "amount": 948418,
+     "total": 4409195282
+    },
+    {
+     "rank": 4,
+     "winners": 211663,
+     "amount": 50000,
+     "total": 10583150000
+    },
+    {
+     "rank": 5,
+     "winners": 3139766,
+     "amount": 5000,
+     "total": 15698830000
+    }
+   ],
+   "sales": 61555530677
+  },
+  {
+   "round": 1209,
+   "date": "2026-01-31",
+   "numbers": [
+    2,
+    17,
+    20,
+    35,
+    37,
+    39
+   ],
+   "bonus": 24,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 22,
+     "amount": 1371910466,
+     "total": 30182030252
+    },
+    {
+     "rank": 2,
+     "winners": 73,
+     "amount": 68908745,
+     "total": 5030338385
+    },
+    {
+     "rank": 3,
+     "winners": 3141,
+     "amount": 1601509,
+     "total": 5030339769
+    },
+    {
+     "rank": 4,
+     "winners": 163147,
+     "amount": 50000,
+     "total": 8157350000
+    },
+    {
+     "rank": 5,
+     "winners": 2724028,
+     "amount": 5000,
+     "total": 13620140000
+    }
+   ],
+   "sales": 62020198406
+  },
+  {
+   "round": 1208,
+   "date": "2026-01-24",
+   "numbers": [
+    6,
+    27,
+    30,
+    36,
+    38,
+    42
+   ],
+   "bonus": 25,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 6,
+     "amount": 5001713625,
+     "total": 30010281750
+    },
+    {
+     "rank": 2,
+     "winners": 68,
+     "amount": 73554613,
+     "total": 5001713684
+    },
+    {
+     "rank": 3,
+     "winners": 2932,
+     "amount": 1705906,
+     "total": 5001716392
+    },
+    {
+     "rank": 4,
+     "winners": 149359,
+     "amount": 50000,
+     "total": 7467950000
+    },
+    {
+     "rank": 5,
+     "winners": 2544535,
+     "amount": 5000,
+     "total": 12722675000
+    }
+   ],
+   "sales": 60204336826
+  },
+  {
+   "round": 1207,
+   "date": "2026-01-17",
+   "numbers": [
+    10,
+    22,
+    24,
+    27,
+    38,
+    45
+   ],
+   "bonus": 11,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 17,
+     "amount": 1733202949,
+     "total": 29464450133
+    },
+    {
+     "rank": 2,
+     "winners": 86,
+     "amount": 57101648,
+     "total": 4910741728
+    },
+    {
+     "rank": 3,
+     "winners": 3365,
+     "amount": 1459359,
+     "total": 4910743035
+    },
+    {
+     "rank": 4,
+     "winners": 168020,
+     "amount": 50000,
+     "total": 8401000000
+    },
+    {
+     "rank": 5,
+     "winners": 2756042,
+     "amount": 5000,
+     "total": 13780210000
+    }
+   ],
+   "sales": 61467144896
+  },
+  {
+   "round": 1206,
+   "date": "2026-01-10",
+   "numbers": [
+    1,
+    3,
+    17,
+    26,
+    27,
+    42
+   ],
+   "bonus": 23,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 15,
+     "amount": 1868807000,
+     "total": 28032105000
+    },
+    {
+     "rank": 2,
+     "winners": 74,
+     "amount": 63135372,
+     "total": 4672017528
+    },
+    {
+     "rank": 3,
+     "winners": 3329,
+     "amount": 1403430,
+     "total": 4672018470
+    },
+    {
+     "rank": 4,
+     "winners": 172867,
+     "amount": 50000,
+     "total": 8643350000
+    },
+    {
+     "rank": 5,
+     "winners": 2897371,
+     "amount": 5000,
+     "total": 14486855000
+    }
+   ],
+   "sales": 60506345998
+  },
+  {
+   "round": 1205,
+   "date": "2026-01-03",
+   "numbers": [
+    1,
+    4,
+    16,
+    23,
+    31,
+    41
+   ],
+   "bonus": 2,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 10,
+     "amount": 3226386263,
+     "total": 32263862630
+    },
+    {
+     "rank": 2,
+     "winners": 97,
+     "amount": 55436191,
+     "total": 5377310527
+    },
+    {
+     "rank": 3,
+     "winners": 3486,
+     "amount": 1542545,
+     "total": 5377311870
+    },
+    {
+     "rank": 4,
+     "winners": 174740,
+     "amount": 50000,
+     "total": 8737000000
+    },
+    {
+     "rank": 5,
+     "winners": 2915978,
+     "amount": 5000,
+     "total": 14579890000
+    }
+   ],
+   "sales": 66335375027
+  },
+  {
+   "round": 1204,
+   "date": "2025-12-27",
+   "numbers": [
+    8,
+    16,
+    28,
+    30,
+    31,
+    44
+   ],
+   "bonus": 27,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 18,
+     "amount": 1661007688,
+     "total": 29898138384
+    },
+    {
+     "rank": 2,
+     "winners": 95,
+     "amount": 52452875,
+     "total": 4983023125
+    },
+    {
+     "rank": 3,
+     "winners": 3361,
+     "amount": 1482602,
+     "total": 4983025322
+    },
+    {
+     "rank": 4,
+     "winners": 164919,
+     "amount": 50000,
+     "total": 8245950000
+    },
+    {
+     "rank": 5,
+     "winners": 2753835,
+     "amount": 5000,
+     "total": 13769175000
+    }
+   ],
+   "sales": 61879309500
+  },
+  {
+   "round": 1203,
+   "date": "2025-12-20",
+   "numbers": [
+    3,
+    6,
+    18,
+    29,
+    35,
+    39
+   ],
+   "bonus": 24,
+   "ranks": [
+    {
+     "rank": 1,
+     "winners": 21,
+     "amount": 1368060733,
+     "total": 28729275393
+    },
+    {
+     "rank": 2,
+     "winners": 118,
+     "amount": 40578073,
+     "total": 4788212614
+    },
+    {
+     "rank": 3,
+     "winners": 3588,
+     "amount": 1334508,
+     "total": 4788214704
+    },
+    {
+     "rank": 4,
+     "winners": 171960,
+     "amount": 50000,
+     "total": 8598000000
+    },
+    {
+     "rank": 5,
+     "winners": 2784823,
+     "amount": 5000,
+     "total": 13924115000
+    }
+   ],
+   "sales": 60827815500
+  }
+ ]
+}

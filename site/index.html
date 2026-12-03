@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>복권 당첨 정보</title>
+<meta name="description" content="로또 6/45 · 연금복권 720+ 당첨번호와 스피또 1000/2000 출고율·잔여 1,2등 현황">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="a">
+<header class="top">
+  <h1>복권 당첨 정보</h1>
+  <div class="clock" id="clock"></div>
+  <div class="controls">
+    <div class="seg" role="group" aria-label="화면 방식">
+      <button type="button" data-set-mode="a" aria-pressed="true">한눈에</button>
+      <button type="button" data-set-mode="b" aria-pressed="false">자동전환</button>
+    </div>
+    <button type="button" class="icon-btn" id="fs" title="전체화면">전체화면</button>
+  </div>
+</header>
+
+<main id="board">
+  <section class="panel" id="p-lotto" data-slide="0" aria-label="로또 6/45"></section>
+  <section class="panel" id="p-pension" data-slide="1" aria-label="연금복권 720+"></section>
+  <section class="panel" id="p-sp1000" data-slide="2" aria-label="스피또 1000"></section>
+  <section class="panel" id="p-sp2000" data-slide="3" aria-label="스피또 2000"></section>
+</main>
+
+<footer class="foot">
+  <div class="dots" id="dots" aria-hidden="true"></div>
+  <span id="updated"></span>
+  <span class="src">자료: 동행복권 공개 정보 · 비공식 안내 화면 · 정확한 당첨 확인은 판매점/동행복권에서</span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
