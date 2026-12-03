@@ -69,28 +69,49 @@
   }
 
   // ── 스피또 ──
+  // 동행복권 데이터의 1등 금액(rnk1Atm)은 낱장 기준이라, 세트 구매 금액이 따로 있는 상품은 여기서 보정
+  // 출처: 동행복권 상품소개 (스피또2000 1등: 낱장 10억 / 세트 20억)
+  const SP_PRIZE = {
+    '스피또 2000': { main: '최대 20억원', sub: '세트 20억 · 낱장 10억' },
+  };
+
   function renderSpeetto(list, id, title) {
     const el = $(id);
     const selling = (list || []).filter((x) => x.status === '판매중');
     if (!selling.length) { el.innerHTML = `<div class="p-head"><h2>${title}</h2></div><div class="empty">판매중인 회차 정보가 없습니다</div>`; return; }
-    const cnt = (r) => r ? `${n(r.left)}<small> / ${n(r.total)}매</small>` : '-';
-    const rows = selling.map((x) => {
+    const cnt = (r) => r ? `<b>${n(r.left)}</b><small> / ${n(r.total)}매</small>` : '-';
+    const cards = selling.map((x) => {
       const has1 = x.rank1 && x.rank1.left > 0;
       return `
-      <tr class="${has1 ? '' : 'sold'}">
-        <td class="rank">${x.round}회${has1 ? '<span class="tag yes">✓ 1등 남음</span>' : '<span class="tag no">1등 소진</span>'}</td>
-        <td><div class="ship"><span class="bar" role="img" aria-label="출고율 ${x.shipRate}%"><i style="width:${Math.min(100, x.shipRate)}%"></i></span><b>${x.shipRate}%</b></div></td>
-        <td class="left amt">${cnt(x.rank1)}</td>
-        <td class="left">${cnt(x.rank2)}</td>
-      </tr>`;
+      <article class="sp-card ${has1 ? '' : 'sold'}">
+        ${x.img ? `<img class="sp-img" src="${esc(x.img)}" alt="${title} ${x.round}회 복권 이미지" loading="lazy">` : '<div class="sp-img sp-noimg">이미지 없음</div>'}
+        <div class="sp-info">
+          <div class="sp-title"><span class="sp-round">${x.round}회</span>${has1 ? '<span class="tag yes">✓ 1등 남음</span>' : '<span class="tag no">1등 소진</span>'}</div>
+          <div class="ship"><span class="k">출고율</span><span class="bar" role="img" aria-label="출고율 ${x.shipRate}%"><i style="width:${Math.min(100, x.shipRate)}%"></i></span><b>${x.shipRate}%</b></div>
+          <div class="sp-left"><span><span class="k">1등 남음</span> ${cnt(x.rank1)}</span><span><span class="k">2등 남음</span> ${cnt(x.rank2)}</span></div>
+        </div>
+      </article>`;
     }).join('');
     const asOf = selling[0]?.asOf ? `20${selling[0].asOf.replace(/-/g, '.')} 기준` : '';
     el.innerHTML = `
-      <div class="p-head"><h2>${title}</h2><span class="round">1등 ${esc(selling[0].prize1)}</span><span class="date">${asOf}</span></div>
-      <div class="tbl-scroll"><table>
-        <thead><tr><th>판매중 회차</th><th>출고율</th><th>1등 남은 매수</th><th>2등 남은 매수</th></tr></thead>
-        <tbody>${rows}</tbody></table></div>`;
+      <div class="p-head"><h2>${title}</h2><span class="round">1등 ${esc(SP_PRIZE[title]?.main || selling[0].prize1)}</span>${SP_PRIZE[title] ? `<span class="prize-sub">${esc(SP_PRIZE[title].sub)}</span>` : ''}<span class="date">${asOf}</span></div>
+      <div class="sp-cards">${cards}</div>`;
   }
+
+  // 판매중 회차가 많아져 칸이 넘치면 그 칸 글자·이미지를 단계적으로 줄인다 (모니터 화면 전용)
+  function fitPanels() {
+    document.querySelectorAll('.panel').forEach((p) => {
+      p.style.fontSize = '';
+      if (innerWidth <= 900) return;
+      let s = 1;
+      while (p.scrollHeight > p.clientHeight + 1 && s > 0.6) {
+        s -= 0.05;
+        p.style.fontSize = s + 'em';
+      }
+    });
+  }
+  addEventListener('resize', () => { clearTimeout(fitPanels.t); fitPanels.t = setTimeout(fitPanels, 200); });
+  document.addEventListener('load', (e) => { if (e.target.tagName === 'IMG') fitPanels(); }, true);
 
   // ── 데이터 ──
   async function load(name) {
@@ -105,6 +126,7 @@
     renderPension(pension);
     renderSpeetto(sp?.sp1000, '#p-sp1000', '스피또 1000');
     renderSpeetto(sp?.sp2000, '#p-sp2000', '스피또 2000');
+    fitPanels();
     const ts = [lotto, pension, sp].map((x) => x?.updatedAt).filter(Boolean).sort().pop();
     $('#updated').textContent = ts ? `데이터 갱신 ${new Date(ts).toLocaleString('ko-KR', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}` : '';
   }
@@ -124,6 +146,7 @@
     try { localStorage.setItem('mode', m); } catch {}
     const u = new URL(location.href); u.searchParams.set('mode', m); history.replaceState(null, '', u);
     clearInterval(timer);
+    fitPanels();
     if (m === 'b') { showSlide(0); timer = setInterval(() => showSlide(slide + 1), SLIDE_MS); }
   }
   document.querySelectorAll('[data-set-mode]').forEach((b) => b.addEventListener('click', () => setMode(b.dataset.setMode)));

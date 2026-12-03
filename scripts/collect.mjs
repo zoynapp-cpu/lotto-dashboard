@@ -1,6 +1,6 @@
 // 동행복권 데이터 수집기 (Node 18+, 외부 의존성 없음)
 // 실행: node scripts/collect.mjs  → site/data/*.json 갱신
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, stat, readdir, unlink } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -176,10 +176,45 @@ async function collectSpeetto() {
         salesEnd: x.stNtslEndDt,
         claimEnd: x.stGiveEndDt,
         asOf: x.dataChgDt,
+        srcImg: x.stMainImgStrgPathNm || null,
       }))
       .sort((a, b) => b.round - a.round);
     if (!out[type].length) throw new Error(`${type} 데이터 없음`);
   }
+
+  // 판매중 회차의 실물 복권 이미지를 내려받아 사이트에 함께 올린다 (원본 사이트 핫링크 차단 대비)
+  const IMG_DIR = join(DATA_DIR, '..', 'img', 'speetto');
+  await mkdir(IMG_DIR, { recursive: true });
+  const keep = new Set();
+  for (const [type, list] of Object.entries(out)) {
+    for (const x of list) {
+      const src = x.srcImg;
+      delete x.srcImg;
+      if (x.status !== '판매중' || !src) continue;
+      const ext = (src.match(/\.(png|jpe?g|gif|webp)$/i) || ['', 'png'])[1].toLowerCase();
+      const name = `${type}_${x.round}.${ext}`;
+      const file = join(IMG_DIR, name);
+      keep.add(name);
+      try {
+        await stat(file);
+      } catch {
+        try {
+          const res = await fetch(`${BASE}/winImages${src}`, { headers: { 'User-Agent': HEADERS['User-Agent'], Referer: BASE + '/' } });
+          const type_ = res.headers.get('content-type') || '';
+          if (!res.ok || !type_.startsWith('image/')) throw new Error(`HTTP ${res.status} ${type_}`);
+          await writeFile(file, Buffer.from(await res.arrayBuffer()));
+          console.log(`  이미지 저장: ${name}`);
+        } catch (e) {
+          console.error(`  이미지 실패(${name}): ${e.message}`);
+          keep.delete(name);
+          continue;
+        }
+      }
+      x.img = `img/speetto/${name}`;
+    }
+  }
+  // 판매가 끝난 회차 이미지는 정리
+  for (const f of await readdir(IMG_DIR)) if (!keep.has(f)) await unlink(join(IMG_DIR, f));
   return writeIfChanged('speetto.json', { updatedAt: new Date().toISOString(), sp1000: out.SP1000, sp2000: out.SP2000 });
 }
 

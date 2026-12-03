@@ -65,13 +65,8 @@ body {
 body[data-mode="a"] #board {
   display: grid; gap: var(--gap);
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.1fr);
-  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
-  grid-template-areas: "l p s1" "l p s2";
+  grid-template-rows: minmax(0, 1fr);
 }
-body[data-mode="a"] #p-lotto { grid-area: l; }
-body[data-mode="a"] #p-pension { grid-area: p; }
-body[data-mode="a"] #p-sp1000 { grid-area: s1; }
-body[data-mode="a"] #p-sp2000 { grid-area: s2; }
 body[data-mode="a"] .ship .bar { width: 3.5em; }
 body[data-mode="a"] .ball { width: 2.35em; height: 2.35em; }
 /* B: 자동전환 – 한 장씩 크게 */
@@ -140,6 +135,32 @@ body[data-mode="b"] #p-pension td { padding: .3em .6em; }
 body[data-mode="b"] #p-pension td.rank .note { display: inline; margin-left: .6em; }
 
 /* ── 스피또 ── */
+#p-speetto { gap: calc(var(--gap) * 1.6); }
+.sp-block { display: flex; flex-direction: column; gap: calc(var(--gap) * .6); min-height: 0; }
+.sp-block + .sp-block { border-top: 1px solid var(--line); padding-top: calc(var(--gap) * 1.2); }
+.prize-sub { color: var(--ink-2); font-size: .85em; }
+/* 회차 카드: 왼쪽 실물 이미지, 오른쪽 현황 */
+.sp-cards { display: grid; gap: calc(var(--gap) * .7); }
+.sp-card {
+  display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: calc(var(--gap) * .9);
+  align-items: center; background: var(--panel-2); border: 1px solid var(--line);
+  border-radius: 12px; padding: calc(var(--gap) * .6);
+}
+.sp-img { width: 100%; aspect-ratio: 643 / 415; object-fit: cover; object-position: top; border-radius: 8px; display: block; background: var(--bar-bg); }
+.sp-noimg { display: grid; place-items: center; color: var(--ink-3); font-size: .75em; }
+.sp-info { display: grid; gap: .35em; min-width: 0; }
+.sp-title { display: flex; align-items: center; flex-wrap: wrap; }
+.sp-round { font-weight: 900; font-size: 1.2em; }
+.sp-card .ship { justify-content: flex-start; }
+.sp-card .ship .bar { flex: 1; max-width: 9em; }
+.k { color: var(--ink-3); font-size: .85em; margin-right: .3em; }
+.sp-left { display: flex; gap: 1.2em; flex-wrap: wrap; }
+.sp-left b { font-size: 1.15em; }
+.sp-left small { color: var(--ink-3); }
+.sp-card.sold { opacity: .6; }
+.sp-card.sold .sp-img { filter: grayscale(.6); }
+body[data-mode="b"] .sp-cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 30em), 1fr)); }
+body[data-mode="b"] .sp-card { grid-template-columns: 15em minmax(0, 1fr); }
 .sp-wrap { display: grid; gap: var(--gap); grid-template-columns: 1fr; min-height: 0; }
 .ship { display: flex; align-items: center; gap: .6em; justify-content: flex-end; }
 .ship .bar { width: 7em; height: .6em; background: var(--bar-bg); border-radius: 4px; overflow: hidden; }
@@ -192,8 +213,8 @@ body[data-mode="b"] .dots { display: flex; }
   body[data-mode] #p-pension { display: flex; flex-direction: column; }
   body[data-mode] #p-pension td.rank .note { display: block; margin: 0; }
   body[data-mode] #p-pension td.amt { white-space: normal; }
-  body[data-mode] .ship .bar { display: none; }
-  .tag { display: block; width: fit-content; margin: .2em 0 0; }
+  body[data-mode] .sp-card { grid-template-columns: 7.5em minmax(0, 1fr); }
+  body[data-mode] .sp-cards { grid-template-columns: 1fr; }
   .tbl-scroll { overflow-x: auto; }
   .ship .bar { width: 3.5em; }
   .foot { padding: 12px 16px; }
