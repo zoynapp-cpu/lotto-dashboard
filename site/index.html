@@ -3,39 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>복권 당첨 정보</title>
-<meta name="description" content="로또 6/45 · 연금복권 720+ 당첨번호와 스피또 1000/2000 출고율·잔여 1,2등 현황">
+<title>복권 당첨 결과</title>
+<meta name="description" content="로또 6/45 · 연금복권 720+ 회차별 당첨번호와 당첨금, 스피또 1000 · 2000 출고율과 남은 1·2등">
+<meta name="theme-color" content="#f3ede1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=__V__">
 </head>
 <body data-mode="a">
-<header class="top">
-  <h1>복권 당첨 정보</h1>
-  <div class="clock" id="clock"></div>
-  <div class="controls">
-    <div class="seg" role="group" aria-label="화면 방식">
-      <button type="button" data-set-mode="a" aria-pressed="true">한눈에</button>
-      <button type="button" data-set-mode="b" aria-pressed="false">자동전환</button>
-    </div>
-    <button type="button" class="icon-btn" id="fs" title="전체화면">전체화면</button>
+<header class="mast">
+  <div class="mast-title">
+    <p class="mast-kicker">이번 주 복권 당첨 결과</p>
+    <h1>복권 결과 게시판</h1>
   </div>
+  <div class="mast-next" id="next" aria-live="off"></div>
+  <div class="mast-side">
+    <p class="mast-clock" id="clock"></p>
+    <div class="mast-ctrl">
+      <div class="seg" role="group" aria-label="화면 방식">
+        <button type="button" data-set-mode="a" aria-pressed="true">한눈에</button>
+        <button type="button" data-set-mode="b" aria-pressed="false">자동전환</button>
+      </div>
+      <button type="button" class="seg-btn" id="fs">전체화면</button>
+    </div>
+  </div>
+  <div class="slide-progress" aria-hidden="true"><i id="progress"></i></div>
 </header>
 
 <main id="board">
-  <section class="panel" id="p-lotto" data-slide="0" aria-label="로또 6/45"></section>
-  <section class="panel" id="p-pension" data-slide="1" aria-label="연금복권 720+"></section>
-  <section class="panel" id="p-speetto" data-slide="2" aria-label="스피또 1000 · 2000">
+  <section class="panel" id="p-lotto" aria-label="로또 6/45"></section>
+  <section class="panel" id="p-pension" aria-label="연금복권 720+"></section>
+  <section class="panel" id="p-speetto" aria-label="스피또 1000 · 2000">
     <div class="sp-block" id="p-sp1000"></div>
     <div class="sp-block" id="p-sp2000"></div>
   </section>
 </main>
 
 <footer class="foot">
-  <div class="dots" id="dots" aria-hidden="true"></div>
   <span id="updated"></span>
-  <span class="src">자료: 동행복권 공개 정보 · 비공식 안내 화면 · 정확한 당첨 확인은 판매점/동행복권에서</span>
+  <span class="foot-src">자료 동행복권 공개 정보 · 비공식 안내 화면 · 당첨 확인은 판매점 또는 동행복권에서</span>
 </footer>
 <script src="app.js?v=__V__"></script>
 </body>
