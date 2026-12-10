@@ -1,6 +1,74 @@
 {
- "updatedAt": "2026-12-03T10:10:02.442Z",
+ "updatedAt": "2026-12-10T10:15:02.704Z",
  "draws": [
+  {
+   "round": 345,
+   "date": "2026-12-10",
+   "group": "4",
+   "number": "408182",
+   "bonus": "682465",
+   "ranks": [
+    {
+     "rank": 1,
+     "label": "1등",
+     "rule": "조 + 6자리",
+     "pay": "월 700만원 × 20년",
+     "amount": 1680000000,
+     "winners": 0
+    },
+    {
+     "rank": 2,
+     "label": "2등",
+     "rule": "6자리 (조 불일치)",
+     "pay": "월 100만원 × 10년",
+     "amount": 120000000,
+     "winners": 0
+    },
+    {
+     "rank": 3,
+     "label": "3등",
+     "rule": "끝 5자리",
+     "amount": 1000000,
+     "winners": 0
+    },
+    {
+     "rank": 4,
+     "label": "4등",
+     "rule": "끝 4자리",
+     "amount": 100000,
+     "winners": 0
+    },
+    {
+     "rank": 5,
+     "label": "5등",
+     "rule": "끝 3자리",
+     "amount": 50000,
+     "winners": 0
+    },
+    {
+     "rank": 6,
+     "label": "6등",
+     "rule": "끝 2자리",
+     "amount": 5000,
+     "winners": 0
+    },
+    {
+     "rank": 7,
+     "label": "7등",
+     "rule": "끝 1자리",
+     "amount": 1000,
+     "winners": 0
+    },
+    {
+     "rank": 21,
+     "label": "보너스",
+     "rule": "보너스 6자리",
+     "pay": "월 100만원 × 10년",
+     "amount": 120000000,
+     "winners": 0
+    }
+   ]
+  },
   {
    "round": 344,
    "date": "2026-12-03",
