@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-08T07:00:03.489Z",
+ "updatedAt": "2026-12-10T01:20:02.514Z",
  "sp1000": [
   {
    "round": 112,
-   "status": "판매중",
+   "status": "판매종료",
    "shipRate": 14,
    "price": 1000,
    "prize1": "5억원",
@@ -15,10 +15,9 @@
     "left": 60,
     "total": 60
    },
-   "salesEnd": "2026-12-31",
-   "claimEnd": "2027-12-31",
-   "asOf": "26-12-04",
-   "img": "img/speetto/SP1000_112.png"
+   "salesEnd": "2026-12-08",
+   "claimEnd": "2027-12-08",
+   "asOf": "26-12-04"
   },
   {
    "round": 111,
