@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T11:45:02.649Z",
+ "updatedAt": "2026-12-12T11:50:02.697Z",
  "draws": [
   {
    "round": 1254,
@@ -16,36 +16,36 @@
    "ranks": [
     {
      "rank": 1,
-     "winners": 0,
-     "amount": 0,
-     "total": 0
+     "winners": 20,
+     "amount": 1465062394,
+     "total": 29301247880
     },
     {
      "rank": 2,
-     "winners": 0,
-     "amount": 0,
-     "total": 0
+     "winners": 74,
+     "amount": 65993802,
+     "total": 4883541348
     },
     {
      "rank": 3,
-     "winners": 0,
-     "amount": 0,
-     "total": 0
+     "winners": 3058,
+     "amount": 1596973,
+     "total": 4883543434
     },
     {
      "rank": 4,
-     "winners": 0,
-     "amount": 0,
-     "total": 0
+     "winners": 148633,
+     "amount": 50000,
+     "total": 7431650000
     },
     {
      "rank": 5,
-     "winners": 0,
-     "amount": 0,
-     "total": 0
+     "winners": 2515062,
+     "amount": 5000,
+     "total": 12575310000
     }
    ],
-   "sales": 0
+   "sales": 59075292662
   },
   {
    "round": 1253,
